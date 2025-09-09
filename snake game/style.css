@@ -1,0 +1,79 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #111;
+  color: #fff;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.game-container {
+  margin-top: 40px;
+}
+
+canvas {
+  background-color: #222;
+  border: 2px solid #444;
+}
+
+.info {
+  margin-top: 10px;
+}
+
+#gameOver {
+  margin-top: 20px;
+}
+
+button {
+  padding: 8px 16px;
+  margin-left: 10px;
+  border: none;
+  border-radius: 4px;
+  background-color: #5cb85c;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #4cae4c;
+}
+
+.hidden {
+  display: none;
+}
+/* Mobile controls - add near end of your CSS file */
+.mobile-controls {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.mobile-controls .lr-row {
+  display: flex;
+  gap: 12px;
+}
+
+.mobile-controls button {
+  width: 64px;
+  height: 64px;
+  font-size: 22px;
+  border-radius: 12px;
+  border: none;
+  background: #5cb85c;
+  color: #fff;
+  cursor: pointer;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.mobile-controls button:active {
+  transform: translateY(2px);
+}
+
+/* Hide mobile controls on larger screens */
+@media (min-width: 600px) {
+  .mobile-controls { display: none; }
+}
